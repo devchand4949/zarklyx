@@ -1,0 +1,43 @@
+[
+  {
+    "module": "Lorem ipsum of Terms",
+    "short_description": "By accessing or using this platform, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the platform. By accessing or using this platform, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the platform.",
+    "conditions": [
+      {
+        "id": 1,
+        "title": "Acceptance of Terms",
+        "description": "By accessing or using this platform, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the platform."
+      },
+      {
+        "id": 2,
+        "title": "Platform Usage",
+        "description": "By accessing or using this platform, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the platform."
+      }, {
+        "id": 3,
+        "title": "Account Responsibility",
+        "description": "The platform provides business management tools including project management, client management, employee management, and related services. Usage is permitted only for lawful business purposes."
+      },
+      {
+        "id": 4,
+        "title": "Subscription & Payments",
+        "description": "By accessing or using this platform, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the platform."
+      },
+      {
+        "id": 5,
+        "title": "Data Accuracy",
+        "description": "The platform provides business management tools including project management, client management, employee management, and related services. Usage is permitted only for lawful business purposes."
+      },
+      {
+        "id": 6,
+        "title": "Intellectual Property",
+        "description": "The platform provides business management tools including project management, client management, employee management, and related services. Usage is permitted only for lawful business purposes."
+      },
+      {
+        "id": 7,
+        "title": "Termination",
+        "description": "The platform provides business management tools including project management, client management, employee management, and related services. Usage is permitted only for lawful business purposes."
+      }
+    ],
+    "last_description" : ""
+  }
+]
